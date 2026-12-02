@@ -34,7 +34,7 @@ The 4.0 compatibility study validated all eight feature groups on one official s
 
 <!-- brave-compatibility:start -->
 
-Stable Brave [v1.100.59](https://github.com/brave/brave-browser/releases/tag/v1.100.59) on Windows x64.
+Stable Brave [v1.100.62](https://github.com/brave/brave-browser/releases/tag/v1.100.62) on Windows x64.
 
 **8 of 8 features available**
 
@@ -49,7 +49,7 @@ Stable Brave [v1.100.59](https://github.com/brave/brave-browser/releases/tag/v1.
 | Rounded webpage | Available |
 | Suggestions | Available |
 
-[Published cache record](https://github.com/bardelyne/brave-acrylic/blob/symbol-cache/feature-releases-v9/v1.100.59.json)
+[Published cache record](https://github.com/bardelyne/brave-acrylic/blob/symbol-cache/feature-releases-v9/v1.100.62.json)
 
 <!-- brave-compatibility:end -->
 
