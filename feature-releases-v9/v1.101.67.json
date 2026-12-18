@@ -1,0 +1,235 @@
+{
+  "format": "windhawk-feature-cache-v1",
+  "extractor": 1,
+  "abiRevision": 9,
+  "clientVersion": "4.0",
+  "key": "FDF4D76D8653E1CD4C4C44205044422E1",
+  "machine": 34404,
+  "timestamp": 1797574803,
+  "imageSize": 346460160,
+  "records": 4101280,
+  "infoAge": 2,
+  "dbiAge": 1,
+  "sha256": "34877df01577addffd9f1cb9a2948688d85cf4485f21f5854687cd139fb7431d",
+  "features": {
+    "verticalTabs": {
+      "available": true,
+      "missing": [],
+      "reasons": []
+    },
+    "toolbar": {
+      "available": true,
+      "missing": [],
+      "reasons": []
+    },
+    "addressBar": {
+      "available": true,
+      "missing": [],
+      "reasons": []
+    },
+    "webpage": {
+      "available": true,
+      "missing": [],
+      "reasons": []
+    },
+    "menus": {
+      "available": true,
+      "missing": [],
+      "reasons": []
+    },
+    "popups": {
+      "available": true,
+      "missing": [],
+      "reasons": []
+    },
+    "roundedWebpage": {
+      "available": true,
+      "missing": [],
+      "reasons": []
+    },
+    "suggestions": {
+      "available": true,
+      "missing": [],
+      "reasons": []
+    }
+  },
+  "functions": [
+    {
+      "name": "protected: virtual void __cdecl views::View::OnPaintBackground(class gfx::Canvas *)",
+      "rva": 5258224
+    },
+    {
+      "name": "public: void __cdecl gfx::Canvas::DrawColor(unsigned int,enum SkBlendMode)",
+      "rva": 64811728
+    },
+    {
+      "name": "public: class std::__Cr::basic_string_view<char,struct std::__Cr::char_traits<char> > __cdecl views::View::GetClassNameW(void)const",
+      "rva": 15069712
+    },
+    {
+      "name": "private: virtual bool __cdecl BrowserDesktopWindowTreeHostWin_ChromiumImpl::ShouldWindowContentsBeTransparent(void)const",
+      "rva": 63989440
+    },
+    {
+      "name": "public: __cdecl BraveVerticalTabStripContainerView::BraveVerticalTabStripContainerView(class BrowserView *,class views::View *)",
+      "rva": 61438560
+    },
+    {
+      "name": "public: void __cdecl views::View::SetBackground(class std::__Cr::unique_ptr<class views::Background,struct std::__Cr::default_delete<class views::Background> >)",
+      "rva": 19634400
+    },
+    {
+      "name": "public: virtual bool __cdecl LocationBarView::HasFocus(void)const",
+      "rva": 193515776
+    },
+    {
+      "name": "public: virtual bool __cdecl views::View::HasFocus(void)const",
+      "rva": 6381552
+    },
+    {
+      "name": "public: virtual void __cdecl ContentsWebView::OnThemeChanged(void)",
+      "rva": 50647840
+    },
+    {
+      "name": "public: virtual void __cdecl ContentsWebView::RenderViewReady(void)",
+      "rva": 33013136
+    },
+    {
+      "name": "public: virtual void __cdecl ui::LayerAnimator::SetColor(struct SkRGBA4f<3>)",
+      "rva": 18430576
+    },
+    {
+      "name": "public: virtual void __cdecl content::WebContentsImpl::SetPageBaseBackgroundColor(class std::__Cr::optional<unsigned int>)",
+      "rva": 50232032
+    },
+    {
+      "name": "public: virtual void __cdecl ContentsWebView::SetWebContents(class content::WebContents *)",
+      "rva": 42835808
+    },
+    {
+      "name": "struct HWND__ * __cdecl views::HWNDForView(class views::View const *)",
+      "rva": 64724768
+    },
+    {
+      "name": "public: unsigned int __cdecl ui::ColorProvider::GetColor(int)const",
+      "rva": 104509200
+    },
+    {
+      "name": "public: virtual void __cdecl views::MenuScrollViewContainer::OnPaintBackground(class gfx::Canvas *)",
+      "rva": 208738336
+    },
+    {
+      "name": "public: virtual void __cdecl views::BubbleBackground::Paint(class gfx::Canvas *,class views::View *)const",
+      "rva": 209064912
+    },
+    {
+      "name": "public: virtual void __cdecl cc::RecordPaintCanvas::drawRRect(class SkRRect const &,class cc::PaintFlags const &)",
+      "rva": 18532640
+    },
+    {
+      "name": "public: __cdecl RoundedOmniboxResultsFrame::RoundedOmniboxResultsFrame(class views::View *,class LocationBar *,bool)",
+      "rva": 205789872
+    },
+    {
+      "name": "public: virtual __cdecl RoundedOmniboxResultsFrame::~RoundedOmniboxResultsFrame(void)",
+      "rva": 205791824
+    },
+    {
+      "name": "private: virtual void __cdecl ui::Layer::SetRoundedCornersFromAnimation(class gfx::RoundedCornersF const &,enum ui::PropertyChangeReason)",
+      "rva": 8809936
+    },
+    {
+      "name": "public: virtual void __cdecl views::SolidBackground::Paint(class gfx::Canvas *,class views::View *)const",
+      "rva": 51608480
+    },
+    {
+      "name": "public: class gfx::Rect __cdecl views::View::GetLocalBounds(void)const",
+      "rva": 122026064
+    },
+    {
+      "name": "public: static int __cdecl RoundedOmniboxResultsFrame::GetNonResultSectionHeight(bool)",
+      "rva": 205792224
+    },
+    {
+      "name": "const views::SolidBackground::`vftable'",
+      "rva": 295488880
+    },
+    {
+      "name": "public: virtual void __cdecl views::BubbleFrameView::OnThemeChanged(void)",
+      "rva": 208993584
+    },
+    {
+      "name": "public: void __cdecl ui::Layer::SetFillsBoundsOpaquely(bool)",
+      "rva": 8807696
+    },
+    {
+      "name": "public: virtual void __cdecl FadeLabel::OnPaintBackground(class gfx::Canvas *)",
+      "rva": 177827920
+    },
+    {
+      "name": "public: class gfx::Rect __cdecl views::View::GetBoundsInScreen(void)const",
+      "rva": 13420800
+    },
+    {
+      "name": "public: static void __cdecl RoundedOmniboxResultsFrame::OnBeforeWidgetInit(struct views::Widget::InitParams *,class views::Widget *)",
+      "rva": 205792064
+    },
+    {
+      "name": "protected: virtual void __cdecl views::View::OnPaintBorder(class gfx::Canvas *)",
+      "rva": 5258464
+    },
+    {
+      "name": "public: virtual void __cdecl cc::RecordPaintCanvas::drawPath(class SkPath const &,class cc::PaintFlags const &,enum cc::UsePaintCache)",
+      "rva": 103976976
+    },
+    {
+      "name": "bool __cdecl wm::AnimateOnChildWindowVisibilityChanged(class aura::Window *,bool)",
+      "rva": 15246592
+    },
+    {
+      "name": "struct HWND__ * __cdecl views::HWNDForNativeWindow(class aura::Window *const)",
+      "rva": 124898128
+    },
+    {
+      "name": "void __cdecl wm::SetWindowVisibilityAnimationType(class aura::Window *,int)",
+      "rva": 216827440
+    },
+    {
+      "name": "void __cdecl wm::SetWindowVisibilityAnimationDuration(class aura::Window *,class base::TimeDelta const &)",
+      "rva": 216827504
+    },
+    {
+      "name": "public: __cdecl ViewShadow::ViewShadow(class views::View *,class gfx::RoundedCornersF const &,struct ViewShadow::ShadowParameters const &)",
+      "rva": 59751472
+    }
+  ],
+  "modContract": {
+    "abiSha256": "9e55f337e872f5dcd6d3aaa055e0ada1495dce2121abf1a6adb25b8aa1d6e4a0"
+  },
+  "tag": "v1.101.67",
+  "assets": {
+    "archive": {
+      "id": 900300226,
+      "name": "brave-v1.101.67-win32-x64.zip",
+      "size": 264154023,
+      "updated_at": "2026-12-18T09:16:17Z",
+      "digest": "sha256:2de16e60f531ef9179bb465809e444cfc97047dd220ec19767303233d607d4d0"
+    },
+    "checksum": {
+      "id": 900300235,
+      "name": "brave-v1.101.67-win32-x64.zip.sha256",
+      "size": 95,
+      "updated_at": "2026-12-18T09:16:09Z",
+      "digest": "sha256:8f6094959b2660080fcccbb26c3c49b5e7b896db05313f65b93beefe644d231c"
+    }
+  },
+  "modSourceSha256": "40a9b84fe2a0168c8a8ef49ce256cd9083a5d7d1c821f96aa40b50bfad615aa8",
+  "createdUtc": "2026-12-18T18:24:47.710Z",
+  "source": {
+    "release": "https://github.com/brave/brave-browser/releases/download/v1.101.67/brave-v1.101.67-win32-x64.zip",
+    "archiveSha256": "2de16e60f531ef9179bb465809e444cfc97047dd220ec19767303233d607d4d0",
+    "dllSha256": "e040a71448b7e8f88f66606819c2a4bd92801c358f20ee6eeb96a4030374cc2d",
+    "symbols": "https://brave-symbols.s3.brave.com/chrome.dll.pdb/FDF4D76D8653E1CD4C4C44205044422E1/chrome.dll.pdb"
+  },
+  "elapsedMs": 394265
+}
